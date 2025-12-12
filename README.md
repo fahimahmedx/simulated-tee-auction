@@ -1,6 +1,8 @@
-# TEE Auction System
+# Simulated TEE Auction System
 
 A **Trusted Execution Environment (TEE)** based sealed-bid auction simulator built in Rust. This project demonstrates how TEEs can enable privacy-preserving auctions where bids remain confidential until the reveal phase.
+
+The goal for this project was for me to learn how TEE concepts can be applied to real world projects.
 
 ## 🎯 Overview
 
@@ -53,7 +55,7 @@ A Trusted Execution Environment is a secure area of a processor that guarantees:
 
 ```bash
 # Clone or navigate to the project
-cd tee-rfq
+cd simulated-tee-auction
 
 # Build the project
 cargo build --release
